@@ -29,9 +29,7 @@ body {
   font-weight: 400;
 }
 
-/* ══════════════════════════════════════
-   TOPBAR
-══════════════════════════════════════ */
+
 .topbar {
   background: var(--green-dark);
   color: #d4e8d5;
@@ -46,9 +44,7 @@ body {
   margin-right: 0.35rem;
 }
 
-/* ══════════════════════════════════════
-   NAV
-══════════════════════════════════════ */
+
 nav {
   position: sticky;
   top: 0;
@@ -304,9 +300,7 @@ nav {
   background: var(--green-light);
 }
 
-/* ══════════════════════════════════════
-   MOBILE DRAWER
-══════════════════════════════════════ */
+
 .mobile-nav {
   display: none;
   position: fixed;
@@ -548,9 +542,7 @@ nav {
   background: var(--green);
 }
 
-/* ══════════════════════════════════════
-   HERO
-══════════════════════════════════════ */
+
 .hero {
   background: linear-gradient(135deg, #e8f0e9 0%, #f5ede8 60%, #fdf8f5 100%);
   overflow: hidden;
@@ -745,9 +737,7 @@ nav {
   }
 }
 
-/* ══════════════════════════════════════
-   FEATURES
-══════════════════════════════════════ */
+/* feature */
 .features {
   background: var(--cream);
   border-top: 1px solid var(--border);
@@ -783,9 +773,7 @@ nav {
   font-size: 0.83rem;
 }
 
-/* ══════════════════════════════════════
-   SECTION HEADER
-══════════════════════════════════════ */
+
 .section-header {
   text-align: center;
   margin-bottom: 2.5rem;
@@ -808,9 +796,7 @@ nav {
   color: var(--dark);
 }
 
-/* ══════════════════════════════════════
-   CATEGORIES
-══════════════════════════════════════ */
+/* category */
 .categories-section {
   max-width: 1200px;
   margin: 0 auto;
@@ -877,9 +863,6 @@ nav {
   letter-spacing: 0.02em;
 }
 
-/* ══════════════════════════════════════
-   PROMO BANNERS
-══════════════════════════════════════ */
 .promo-section {
   max-width: 1200px;
   margin: 0 auto;
@@ -953,9 +936,6 @@ nav {
   background: var(--green-dark);
 }
 
-/* ══════════════════════════════════════
-   PRODUCTS SECTION
-══════════════════════════════════════ */
 .products-section {
   background: var(--cream);
   padding: 4rem 0;
@@ -1032,9 +1012,7 @@ nav {
   flex: 1;
 }
 
-/* ══════════════════════════════════════
-   PRODUCT GRID — MODERN CARD
-══════════════════════════════════════ */
+/* prodcut grid */
 #product-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
