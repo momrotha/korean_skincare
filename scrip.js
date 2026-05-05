@@ -190,8 +190,8 @@ function toggleFav(id, el) {
     favourites.delete(id);
     btn.classList.remove("active", "pop");
     if (icon) {
-  icon.src = "images/heart-outline.png";
-}
+      icon.src = "images/heart-outline.png";
+    }
     showToast('<i class="fa-regular fa-heart"></i> Removed from wishlist');
   } else {
     favourites.add(id);
@@ -199,8 +199,8 @@ function toggleFav(id, el) {
     void btn.offsetWidth;
     btn.classList.add("active", "pop");
     if (icon) {
-  icon.src = "images/heart-outline.png";
-}
+      icon.src = "images/heart-outline.png";
+    }
     showToast('<i class="fa-solid fa-heart"></i> Added to wishlist!');
   }
 
